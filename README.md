@@ -6,11 +6,19 @@ This is a case study. The source code is private.
 
 ![Flow home page](assets/home.jpg)
 
+## Product
+
+**The problem.** Marketplace sellers need photos, copy in two languages and account management, usually from different people.
+
+**What it does.** Sellers find the studio on the public site, and each client follows their own work in a portal.
+
+**Status.** The public site is live. I built the operations platform up to pre-launch.
+
 ## My role
 
-Co-founder and technical lead.
+Former co-founder and developer.
 
-## What I built
+## Engineering
 
 - A bilingual (English and Arabic, right-to-left) marketing site, with a new brand identity.
 - Three portals on one platform: public site, internal operations dashboard and client portal.
@@ -33,10 +41,6 @@ flowchart LR
 ## The challenge
 
 Turning a single marketing site into a multi-tenant platform, with its own auth, permissions, billing and AI job queue, without a rewrite and without breaking the live site.
-
-## Status
-
-The public site is live. The operations platform is built and in pre-launch.
 
 ## Stack
 
